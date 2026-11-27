@@ -5,16 +5,17 @@ class Solution {
         return result;
     }
     private void backtrack(int[] candidates, int target, int start,List<Integer> current, List<List<Integer>> result) {
+    if(start==candidates.length){
         if(target==0){
             result.add(new ArrayList<>(current));
-            return;
         }
-        if(target<0) 
-          return;
-        for(int i=start;i<candidates.length;i++) {
-            current.add(candidates[i]);
-            backtrack(candidates, target - candidates[i], i, current, result);
-            current.remove(current.size() - 1);
-        }
+        return;
+    }
+    if(candidates[start]<=target){
+        current.add(candidates[start]);
+        backtrack(candidates,target-candidates[start],start,current,result);
+        current.remove(current.size()-1);
+    }
+    backtrack(candidates,target,start+1,current,result);
     }
 }
