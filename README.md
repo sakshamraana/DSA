@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/sakshamraana/DSA/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/sakshamraana/DSA/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/sakshamraana/DSA/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/sakshamraana/DSA/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/sakshamraana/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sakshamraana/DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sakshamraana/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sakshamraana/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sakshamraana/DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sakshamraana/DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sakshamraana/DSA/tree/master/0055-jump-game) |
 | [0605-can-place-flowers](https://github.com/sakshamraana/DSA/tree/master/0605-can-place-flowers) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/sakshamraana/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Tree
