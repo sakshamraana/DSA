@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/sakshamraana/DSA/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/sakshamraana/DSA/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/sakshamraana/DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/sakshamraana/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/sakshamraana/DSA/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/sakshamraana/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sakshamraana/DSA/tree/master/0075-sort-colors) |
@@ -186,11 +187,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/sakshamraana/DSA/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/sakshamraana/DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/sakshamraana/DSA/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/sakshamraana/DSA/tree/master/1672-richest-customer-wealth) |
 | [2352-equal-row-and-column-pairs](https://github.com/sakshamraana/DSA/tree/master/2352-equal-row-and-column-pairs) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sakshamraana/DSA/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/sakshamraana/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/sakshamraana/DSA/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/sakshamraana/DSA/tree/master/1929-concatenation-of-array) |
