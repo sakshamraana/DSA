@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/sakshamraana/DSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/sakshamraana/DSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/sakshamraana/DSA/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamraana/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2475-number-of-unequal-triplets-in-array](https://github.com/sakshamraana/DSA/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2540-minimum-common-value](https://github.com/sakshamraana/DSA/tree/master/2540-minimum-common-value) |
 | [2549-count-distinct-numbers-on-board](https://github.com/sakshamraana/DSA/tree/master/2549-count-distinct-numbers-on-board) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamraana/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/sakshamraana/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/sakshamraana/DSA/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/sakshamraana/DSA/tree/master/2733-neither-minimum-nor-maximum) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamraana/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2549-count-distinct-numbers-on-board](https://github.com/sakshamraana/DSA/tree/master/2549-count-distinct-numbers-on-board) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sakshamraana/DSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2810-faulty-keyboard](https://github.com/sakshamraana/DSA/tree/master/2810-faulty-keyboard) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamraana/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
