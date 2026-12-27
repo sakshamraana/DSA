@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/sakshamraana/DSA/tree/master/2129-capitalize-the-title) |
 | [2810-faulty-keyboard](https://github.com/sakshamraana/DSA/tree/master/2810-faulty-keyboard) |
 | [3794-reverse-string-prefix](https://github.com/sakshamraana/DSA/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/sakshamraana/DSA/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2549-count-distinct-numbers-on-board](https://github.com/sakshamraana/DSA/tree/master/2549-count-distinct-numbers-on-board) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sakshamraana/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sakshamraana/DSA/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/sakshamraana/DSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/sakshamraana/DSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2810-faulty-keyboard](https://github.com/sakshamraana/DSA/tree/master/2810-faulty-keyboard) |
 | [3842-toggle-light-bulbs](https://github.com/sakshamraana/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sakshamraana/DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
